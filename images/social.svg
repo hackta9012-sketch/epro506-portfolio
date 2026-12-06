@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#e6f1ec"/>
+
+  <rect x="0" y="420" width="800" height="100" fill="#bfd9cc"/>
+  <g><path d="M60 300 L150 230 L240 300 V420 H60Z" fill="#ffffff" stroke="#3f7d6e" stroke-width="6"/><rect x="128" y="350" width="44" height="70" rx="5" fill="#3f7d6e"/></g>
+  <g><path d="M560 300 L650 230 L740 300 V420 H560Z" fill="#ffffff" stroke="#5b5ea6" stroke-width="6"/><rect x="628" y="350" width="44" height="70" rx="5" fill="#5b5ea6"/></g>
+  <path d="M240 380 C330 300 470 300 560 380" stroke="#e0a458" stroke-width="7" stroke-dasharray="4 14" stroke-linecap="round" fill="none"/>
+  <path d="M400 250 c-18-26 -58-14 -50 16 c6 22 50 46 50 46 s44-24 50-46 c8-30 -32-42 -50-16z" fill="#c8553d"/>
+  
+  <g transform="translate(330,430) scale(1.1)">
+    <rect x="-17.0" y="-70" width="34" height="43.4" rx="14.166666666666668" fill="#3f7d6e"/>
+    <rect x="-14.0" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-82" r="14" fill="#f1c7a3"/>
+    <path d="M-14 -83 a14 14 0 0 1 28 0 q-14 -7.0 -28 0z" fill="#6b3f22"/>
+  </g>
+  
+  <g transform="translate(400,430) scale(1.0)">
+    <rect x="-12.0" y="-46" width="24" height="28.52" rx="10.0" fill="#e0a458"/>
+    <rect x="-9.0" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-55" r="11" fill="#e8b48a"/>
+    <path d="M-11 -56 a11 11 0 0 1 22 0 q-11 -5.5 -22 0z" fill="#3b2a20"/>
+  </g>
+  
+  <g transform="translate(470,430) scale(1.1)">
+    <rect x="-17.0" y="-70" width="34" height="43.4" rx="14.166666666666668" fill="#5b5ea6"/>
+    <rect x="-14.0" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-82" r="14" fill="#c98d62"/>
+    <path d="M-14 -83 a14 14 0 0 1 28 0 q-14 -7.0 -28 0z" fill="#2a1b12"/>
+  </g>
+  <g fill="#3f7d6e" opacity=".5"><circle cx="90" cy="110" r="5"/><circle cx="130" cy="80" r="4"/><circle cx="700" cy="100" r="5"/><circle cx="740" cy="140" r="4"/></g>
+
+</svg>

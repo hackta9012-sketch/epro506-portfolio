@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+  <rect width="800" height="520" fill="#f8efd9"/>
+
+  <rect x="0" y="420" width="800" height="100" fill="#e9d3a2"/>
+  <circle cx="400" cy="210" r="120" fill="#ffffff" stroke="#b07a1f" stroke-width="6"/>
+  <path d="M290 210 h220 M400 92 v236" stroke="#e0a458" stroke-width="4"/>
+  <ellipse cx="400" cy="210" rx="60" ry="118" fill="none" stroke="#e0a458" stroke-width="4"/>
+  <g font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">
+    <g transform="translate(140,120)"><rect x="-70" y="-34" width="140" height="56" rx="18" fill="#3f7d6e"/><text y="2" fill="#fff">Hello</text></g>
+    <g transform="translate(660,110)"><rect x="-70" y="-34" width="140" height="56" rx="18" fill="#c8553d"/><text y="2" fill="#fff">Namaste</text></g>
+    <g transform="translate(120,250)"><rect x="-70" y="-34" width="140" height="56" rx="18" fill="#5b5ea6"/><text y="2" fill="#fff">Marhaba</text></g>
+    <g transform="translate(680,250)"><rect x="-70" y="-34" width="140" height="56" rx="18" fill="#2f6690"/><text y="2" fill="#fff">Ni hao</text></g>
+    <g transform="translate(400,52)"><rect x="-80" y="-34" width="160" height="56" rx="18" fill="#b07a1f"/><text y="2" fill="#fff">Sat Sri Akal</text></g>
+  </g>
+  
+  <g transform="translate(250,440) scale(1.1)">
+    <rect x="-17.0" y="-70" width="34" height="43.4" rx="14.166666666666668" fill="#c8553d"/>
+    <rect x="-14.0" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-82" r="14" fill="#5e3b26"/>
+    <path d="M-14 -83 a14 14 0 0 1 28 0 q-14 -7.0 -28 0z" fill="#120b08"/>
+  </g>
+  
+  <g transform="translate(320,440) scale(1.0)">
+    <rect x="-12.0" y="-46" width="24" height="28.52" rx="10.0" fill="#3f7d6e"/>
+    <rect x="-9.0" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-55" r="11" fill="#f1c7a3"/>
+    <path d="M-11 -56 a11 11 0 0 1 22 0 q-11 -5.5 -22 0z" fill="#d6a24a"/>
+  </g>
+  
+  <g transform="translate(400,440) scale(1.1)">
+    <rect x="-17.0" y="-70" width="34" height="43.4" rx="14.166666666666668" fill="#e0a458"/>
+    <rect x="-14.0" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-82" r="14" fill="#c98d62"/>
+    <path d="M-14 -83 a14 14 0 0 1 28 0 q-14 -7.0 -28 0z" fill="#1b120c"/>
+  </g>
+  
+  <g transform="translate(480,440) scale(1.0)">
+    <rect x="-12.0" y="-46" width="24" height="28.52" rx="10.0" fill="#5b5ea6"/>
+    <rect x="-9.0" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-19.32" width="8.0" height="19.32" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-55" r="11" fill="#8d5a3b"/>
+    <path d="M-11 -56 a11 11 0 0 1 22 0 q-11 -5.5 -22 0z" fill="#120b08"/>
+  </g>
+  
+  <g transform="translate(550,440) scale(1.1)">
+    <rect x="-17.0" y="-70" width="34" height="43.4" rx="14.166666666666668" fill="#2f6690"/>
+    <rect x="-14.0" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <rect x="1" y="-29.4" width="13.0" height="29.4" rx="4" fill="#2b3a42"/>
+    <circle cx="0" cy="-82" r="14" fill="#e8b48a"/>
+    <path d="M-14 -83 a14 14 0 0 1 28 0 q-14 -7.0 -28 0z" fill="#4a3020"/>
+  </g>
+
+</svg>
